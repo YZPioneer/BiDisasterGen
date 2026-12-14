@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / checkpoints / logs
+data/
+datasets/
+checkpoints/
+ckpt/
+logs/
+outputs/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
