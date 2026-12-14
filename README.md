@@ -12,7 +12,7 @@
 ## Share us a :star: if you're interested in this repo
 
 - Official repository of the paper: "**BiDisasterGen: Exploring Bitemporal Cross-Modal Disaster Image Generation for Improved Realism and Downstream Effectiveness**"
-- The code will be available.
+- The code will be available upon paper acceptance.
 
 ## Latest Updates
 - 2026-12-14: The repository is created; the paper is currently under review.
